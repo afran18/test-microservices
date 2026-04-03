@@ -1,0 +1,2 @@
+INSERT INTO customers (name, email, phone) VALUES ('Alice Johnson', 'alice@example.com', '9876543210');
+INSERT INTO customers (name, email, phone) VALUES ('Bob Smith', 'bob@example.com', '9123456789');
